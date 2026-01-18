@@ -1,0 +1,198 @@
+/* Services Animations */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-slide-right {
+    opacity: 0;
+    /* Initially hidden */
+    animation: slideInRight 0.8s ease-out forwards;
+}
+
+.animate-slide-up {
+    opacity: 0;
+    animation: slideInUp 0.8s ease-out forwards;
+    animation-delay: 0.5s;
+}
+
+/* Services CSS Existing + Updates */
+.services-page {
+    padding-top: 150px;
+    min-height: 100vh;
+    padding-bottom: 100px;
+    background: var(--bg-dark);
+}
+
+.services-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.services-header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.services-header p {
+    color: var(--text-muted);
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    overflow: hidden;
+    /* Hide scrollbars if animation goes offscreen */
+}
+
+/* Newsletter Section */
+.newsletter-section {
+    margin-top: 80px;
+    padding: 50px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f1014;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.newsletter-content {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex: 1;
+    min-width: 300px;
+}
+
+.newsletter-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(0, 210, 211, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.newsletter-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.newsletter-text p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.newsletter-form {
+    flex: 1;
+    display: flex;
+    gap: 15px;
+    min-width: 300px;
+}
+
+.newsletter-form input {
+    flex-grow: 1;
+    padding: 15px 20px;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+    outline: none;
+}
+
+.newsletter-form input:focus {
+    border-color: var(--primary);
+}
+
+.tech-card {
+    border: 1px solid #7efff5;
+    border-radius: 24px;
+    padding: 40px 30px;
+    background: #000;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s;
+    min-height: 400px;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(0, 210, 211, 0.2);
+}
+
+.tech-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    font-weight: 700;
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.tech-card p {
+    color: #ccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: auto;
+}
+
+.tech-icon-wrapper {
+    margin-top: 40px;
+    font-size: 3rem;
+    color: #c7ff00;
+}
+
+.tech-icon-wrapper svg {
+    width: 64px;
+    height: 64px;
+    color: #dfff00;
+}
+
+@media (max-width: 768px) {
+    .newsletter-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .newsletter-content {
+        flex-direction: column;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        width: 100%;
+    }
+}

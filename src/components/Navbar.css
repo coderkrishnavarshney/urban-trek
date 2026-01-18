@@ -1,0 +1,136 @@
+/* Top Bar styles */
+.top-bar {
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    font-size: 0.8rem;
+    padding: 8px 0;
+    color: #fff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.top-bar-content {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+
+.app-links {
+    display: flex;
+    gap: 15px;
+}
+
+.app-link {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.app-link:hover {
+    color: var(--primary);
+}
+
+/* Navbar styles */
+.navbar-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    width: 100%;
+}
+
+.navbar {
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    gap: 0.5rem;
+}
+
+.logo-text {
+    letter-spacing: -0.5px;
+}
+
+.highlight {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.nav-btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    color: #000 !important;
+    /* Ensure button text is dark */
+}
+
+/* Mobile Menu */
+.menu-icon {
+    display: none;
+    cursor: pointer;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        /* Position below the navbar */
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        background: rgba(0, 0, 0, 0.95);
+        padding: 2rem;
+        gap: 1.5rem;
+        transform: translateY(-150%);
+        transition: transform 0.3s ease-in-out;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-links.open {
+        transform: translateY(0);
+    }
+
+    .top-bar-content {
+        justify-content: center;
+    }
+}
